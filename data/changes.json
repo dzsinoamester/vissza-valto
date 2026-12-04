@@ -1,20 +1,14 @@
 {
- "at": "2026-12-03T02:25:26.805Z",
+ "at": "2026-12-04T04:22:45.536Z",
  "counts": {
   "total": 4800,
   "added": 0,
-  "removed": 1,
+  "removed": 0,
   "moved": 0,
   "hours": 0
  },
  "added": [],
- "removed": [
-  {
-   "id": 5195,
-   "name": "Központ Vegyes Kiskereskedés",
-   "city": "Ukk"
-  }
- ],
+ "removed": [],
  "moved": [],
  "hours": []
 }
