@@ -1,5 +1,7 @@
 # REpontCheck
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=hungary-bottle-return-machines)
+
 A MOHU **REpont** visszaváltópontjainak keresője – térképen, magyarul, a MOHU arculatával.
 Bal oldali kereső + lista, nagy térkép jelölőkkel, és egy **SOS** mód, ami a legközelebbi *nyitott* ponthoz navigál.
 
