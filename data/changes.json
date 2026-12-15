@@ -1,23 +1,54 @@
 {
- "at": "2026-12-14T19:25:06.183Z",
+ "at": "2026-12-15T23:13:58.967Z",
  "counts": {
-  "total": 4800,
-  "added": 0,
-  "removed": 0,
-  "moved": 2,
-  "hours": 0
+  "total": 4794,
+  "added": 1,
+  "removed": 7,
+  "moved": 0,
+  "hours": 1
  },
- "added": [],
- "removed": [],
- "moved": [
+ "added": [
+  6536
+ ],
+ "removed": [
   {
-   "id": 2357,
-   "m": 230
+   "id": 1897,
+   "name": "Coop",
+   "city": "Kalocsa"
   },
   {
-   "id": 5293,
-   "m": 1308
+   "id": 2236,
+   "name": "SPAR",
+   "city": "Harkány"
+  },
+  {
+   "id": 2966,
+   "name": "Kerek Világ Raktáráruház",
+   "city": "Veszprém"
+  },
+  {
+   "id": 3126,
+   "name": "Bora Italdiszkont",
+   "city": "Békéscsaba"
+  },
+  {
+   "id": 3266,
+   "name": "Coop ABC",
+   "city": "Érpatak"
+  },
+  {
+   "id": 4288,
+   "name": "Megyeri Kis -ker Kft.",
+   "city": "Békéscsaba"
+  },
+  {
+   "id": 5036,
+   "name": "Nemzeti Dohánybolt",
+   "city": "Máza"
   }
  ],
- "hours": []
+ "moved": [],
+ "hours": [
+  516
+ ]
 }
