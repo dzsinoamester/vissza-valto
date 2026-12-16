@@ -1,54 +1,73 @@
 {
- "at": "2026-12-15T23:13:58.967Z",
+ "at": "2026-12-16T14:28:41.514Z",
  "counts": {
-  "total": 4794,
-  "added": 1,
-  "removed": 7,
+  "total": 4788,
+  "added": 4,
+  "removed": 10,
   "moved": 0,
-  "hours": 1
+  "hours": 2
  },
  "added": [
-  6536
+  5516,
+  5531,
+  5537,
+  5543
  ],
  "removed": [
   {
-   "id": 1897,
+   "id": 3701,
+   "name": "1. sz. Coop ABC Abod",
+   "city": "Abod"
+  },
+  {
+   "id": 5221,
+   "name": "DELTA MARKET",
+   "city": "Baja"
+  },
+  {
+   "id": 5353,
    "name": "Coop",
-   "city": "Kalocsa"
+   "city": "Nagykanizsa"
   },
   {
-   "id": 2236,
-   "name": "SPAR",
-   "city": "Harkány"
+   "id": 6304,
+   "name": "38 COOP ABC",
+   "city": "Domoszló"
   },
   {
-   "id": 2966,
-   "name": "Kerek Világ Raktáráruház",
-   "city": "Veszprém"
+   "id": 6305,
+   "name": "35 COOP ABC",
+   "city": "Kisnána"
   },
   {
-   "id": 3126,
-   "name": "Bora Italdiszkont",
-   "city": "Békéscsaba"
+   "id": 6329,
+   "name": "33 COOP ABC",
+   "city": "Visonta"
   },
   {
-   "id": 3266,
-   "name": "Coop ABC",
-   "city": "Érpatak"
+   "id": 6333,
+   "name": "19 COOP ABC",
+   "city": "Kál"
   },
   {
-   "id": 4288,
-   "name": "Megyeri Kis -ker Kft.",
-   "city": "Békéscsaba"
+   "id": 6334,
+   "name": "10 COOP ABC",
+   "city": "Feldebrő"
   },
   {
-   "id": 5036,
-   "name": "Nemzeti Dohánybolt",
-   "city": "Máza"
+   "id": 6335,
+   "name": "12 COOP SZUPER",
+   "city": "Kompolt"
+  },
+  {
+   "id": 6521,
+   "name": "Dózsa Market",
+   "city": "Vásárosdombó"
   }
  ],
  "moved": [],
  "hours": [
-  516
+  5222,
+  5245
  ]
 }
