@@ -1,73 +1,14 @@
 {
- "at": "2026-12-16T14:28:41.514Z",
+ "at": "2026-12-17T09:56:21.582Z",
  "counts": {
   "total": 4788,
-  "added": 4,
-  "removed": 10,
+  "added": 0,
+  "removed": 0,
   "moved": 0,
-  "hours": 2
+  "hours": 0
  },
- "added": [
-  5516,
-  5531,
-  5537,
-  5543
- ],
- "removed": [
-  {
-   "id": 3701,
-   "name": "1. sz. Coop ABC Abod",
-   "city": "Abod"
-  },
-  {
-   "id": 5221,
-   "name": "DELTA MARKET",
-   "city": "Baja"
-  },
-  {
-   "id": 5353,
-   "name": "Coop",
-   "city": "Nagykanizsa"
-  },
-  {
-   "id": 6304,
-   "name": "38 COOP ABC",
-   "city": "Domoszló"
-  },
-  {
-   "id": 6305,
-   "name": "35 COOP ABC",
-   "city": "Kisnána"
-  },
-  {
-   "id": 6329,
-   "name": "33 COOP ABC",
-   "city": "Visonta"
-  },
-  {
-   "id": 6333,
-   "name": "19 COOP ABC",
-   "city": "Kál"
-  },
-  {
-   "id": 6334,
-   "name": "10 COOP ABC",
-   "city": "Feldebrő"
-  },
-  {
-   "id": 6335,
-   "name": "12 COOP SZUPER",
-   "city": "Kompolt"
-  },
-  {
-   "id": 6521,
-   "name": "Dózsa Market",
-   "city": "Vásárosdombó"
-  }
- ],
+ "added": [],
+ "removed": [],
  "moved": [],
- "hours": [
-  5222,
-  5245
- ]
+ "hours": []
 }
